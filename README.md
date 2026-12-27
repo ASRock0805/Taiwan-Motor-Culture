@@ -1,2 +1,11 @@
-# Taiwan Motor Culture
-The project of Web Page Design course in Department of Information Management, National Yunlin University of Science and Technology.
+# Taiwan-Motor-Culture
+
+[Legacy / Archived]
+
+Static HTML/CSS/JavaScript website presenting Taiwan motor culture,
+authored in 2020. The original code is preserved unchanged for
+historical reference.
+
+## License
+
+MIT License. Copyright (c) 2026 Yi-Xuan (Starke) Wang.
