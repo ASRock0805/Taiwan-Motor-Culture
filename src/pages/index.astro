@@ -3,12 +3,12 @@
 import Base from "../layouts/Base.astro";
 import { pages } from "../data/pages";
 const home = pages.find((p) => p.slug === "")!;
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 <Base title={home.title}>
   <h1>{home.title}</h1>
   {home.paragraphs.map((p) => <p>{p}</p>)}
   <ul>
-    {pages.filter((p) => p.slug).map((p) => <li><a href={`${base}/${p.slug}/`}>{p.title}</a></li>)}
+    {pages.filter((p) => p.slug).map((p) => <li><a href={`${base}${p.slug}/`}>{p.title}</a></li>)}
   </ul>
 </Base>
