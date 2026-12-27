@@ -1,6 +1,6 @@
 name: Deploy to GitHub Pages
 on:
-  push: { branches: [main] }
+  push: { branches: [master] }
   workflow_dispatch:
 permissions:
   contents: read
