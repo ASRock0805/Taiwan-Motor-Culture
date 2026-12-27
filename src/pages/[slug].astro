@@ -1,0 +1,13 @@
+---
+/** Static route generated from the typed content model. */
+import Base from "../layouts/Base.astro";
+import { pages } from "../data/pages";
+export function getStaticPaths() {
+  return pages.filter((p) => p.slug).map((p) => ({ params: { slug: p.slug }, props: { page: p } }));
+}
+const { page } = Astro.props;
+---
+<Base title={page.title}>
+  <h1>{page.title}</h1>
+  {page.paragraphs.map((p) => <p>{p}</p>)}
+</Base>
