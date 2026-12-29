@@ -1,5 +1,7 @@
 # Taiwan-Motor-Culture
 
+![Astro TypeScript](https://img.shields.io/badge/Astro-TypeScript-0F4C81?style=flat-square&labelColor=24292F) ![Taiwan Motor Culture](https://img.shields.io/badge/Taiwan-Motor%20Culture-0F766E?style=flat-square&labelColor=24292F) [![Live Site](https://img.shields.io/badge/Live-Site-9A3412?style=flat-square&labelColor=24292F)](https://asrock0805.github.io/Taiwan-Motor-Culture/) ![License MIT](https://img.shields.io/badge/License-MIT-15803D?style=flat-square&labelColor=24292F)
+
 Originally developed as a Web Design course project at National Yunlin
 University of Science and Technology (NYUST) in 2020; modernized to
 v2.0 in 2026. The original version is preserved at the
